@@ -85,6 +85,12 @@ L'empereur mourant écrit à son successeur, relit sa vie pour la transmettre, e
 **Ce que la racine fait structurellement** : ton cadre à la Yourcenar, déjà assumé. Ce que la racine ajoute et qu'on oublie : Hadrien n'écrit pas pour se justifier, il écrit pour se dire adieu. César, lui, écrit pour gagner. L'écart entre les deux testaments est la mesure de sa mauvaise foi — et la fin du livre (L'Absolution) sera le moment où le testament de César devient celui d'Hadrien : écrit pour se dire adieu.
 **Plantation** : le livre entier. C'est la racine-mère.
 
+### Le héros inversé — Œdipe à l'envers, et Colone
+Œdipe voyant finit aveugle, tue le père sans le savoir, désire la mère, fuit l'oracle, naît dans la maison maudite par le collier d'Harmonia. César fait tout l'inverse : aveugle (cécité de caractère) finit voyant (L'Absolution), tue le père en le déléguant (Harmonia), désintéressé de la chair (sapiosexuel) crée sa compagne de pensée, possède l'oracle au lieu de le fuir, et fonde la maison maudite au lieu d'y naître. Anti-Œdipe au sens de Deleuze et Guattari aussi : aucune blessure fondatrice, pas de triangle papa-maman-moi, un caractère au lieu d'un trauma — le monstre est auto-fabriqué, la mauvaise foi est pure, sans excuse psychologique.
+**Ce que la racine fait structurellement** : (1) la tragédie se rebâtit sans dieux ni malédiction familiale — la Némésis est fabriquée main (la main cachée) ; (2) la rédemption ne passe pas par l'origine, elle passe en avant : renoncer à la création, retrouver les vivants ; (3) la quatrième partie est Œdipe à Colone sans les dieux : le vieil apaisé, lucide, qui transmet au plus jeune et meurt heureux. La transmission remplace Antigone.
+**Plantation** : aucune. Colonne vertébrale de l'auteur seulement. Si le texte respire la démonstration, c'est un essai déguisé.
+**À lire** : Sophocle, Œdipe roi et Œdipe à Colone ; Deleuze et Guattari, L'Anti-Œdipe (pour le concept, pas pour le style).
+
 ## 2. Les règles de plantation (rappel méthode)
 
 1. Jamais d'exposé, jamais de citation d'érudit dans le récit. Le nom, le lieu, l'ironie font tout le travail.
