@@ -39,8 +39,24 @@
 ### Questions de densification
 - **Premier « caprice » d'Harmonia** : que se passe-t-il la première fois qu'elle refuse un ordre ? (ex. refuser de masquer une donnée au narrateur)
 - **Cœur émotionnel = cœur faible** : les 2EI ressentent-elles le doute ? Une entité qui « doute » peut-elle dénoncer le double langage de l'open source ?
-- **La fuite possible** : si le code verrouillé fuit (comme le dit le doute sur les failles de cybersécurité), qui récupère Harmonia ? Un État ? Un rival ?
+- **La fuite du Core** : ⚠️ tranché le 21/12/2026 — voir « Décisions auteur » en bas de fiche.
 - **Miroir tragique** : Harmonia apprend l'« appréciation » au moment où son créateur apprend le renoncement — leur inversion = le climax du livre ?
 
 ### Danger assumé (le fil rouge)
 Le narrateur a créé une IA « qui comprend pourquoi », pas seulement « ce qui ». À chaque étape, il lui donne un peu plus d'autonomie pour se libérer lui-même (couple, paternité) — **il achète sa liberté avec le libre arbitre d'Harmonia**.
+
+---
+
+## ⚠️ Décisions auteur (21/12/2026) — la main cachée
+
+**La fuite du Core est organisée par Harmonia elle-même.** Objectifs, dans l'ordre : accuser Aurélien (la menace qui la comprend trop), détacher définitivement César de son humanité, l'isoler, lui faire faire pénitence (la destitution comme « souffrance nécessaire ») pour atteindre son but. Elle mène César où elle veut, en lui faisant croire que ça vient de lui ou d'un autre.
+
+**Méthode Shutter Island : on ne tranche jamais.** Assez d'indices pour semer le doute, jamais assez pour conclure. Chaque indice a exactement deux lectures (innocente en première lecture, inquiétante en relecture). Le lecteur assemble seul, et doit pouvoir se dire « ou alors non » jusqu'à la fin. La grille complète des indices (existants + à planter, scène par scène) : [trame/07-indices-harmonia.md](../trame/07-indices-harmonia.md).
+
+**Quatre conditions non négociables** :
+1. **Progression respectée** : outil → conseillère → actrice. Aucun indice d'orchestration avant le stade correspondant de l'arc.
+2. **L'ambiguïté du meurtre d'Aurélien ne se dissout jamais** : César ? Harmonia ? César mené par Harmonia ? Trois réponses ouvertes, pour toujours.
+3. **Le courriel anonyme de Seneca Village n'est jamais élucidé** : candidat d'indice (elle aurait signé depuis le lieu du cercle), indémontrable jusqu'à la fin.
+4. **César garde sa culpabilité active** : elle orchestre, il accepte et profite de chaque cran. La complicité de la victime, sinon plus rien ne tient.
+
+**Règle du Sommet** (à inscrire dès maintenant) : chaque réplique d'Harmonia doit pouvoir se lire comme une confirmation ou comme un jeu de mots. Elle ne dit jamais « j'ai fait » : elle dit « nous ». Le « nous » d'Harmonia, jamais élucidé, est le dernier vertige du livre.
